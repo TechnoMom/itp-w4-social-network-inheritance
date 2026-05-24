@@ -32,7 +32,7 @@ setup(
     packages=['social_network'],
     maintainer='rmotr.com',
     tests_require=[
-        'pytest==3.0.6',
+        'pytest==9.0.3',
         'pytest-cov==2.4.0',
         'coverage==4.2',
         'factory-boy==2.8.1',
